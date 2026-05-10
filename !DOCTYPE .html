@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>जैन भक्ति मंदिर — 24 तीर्थंकर</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Sans+Devanagari:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+--gold: #b8860b;
+--gold2: #d4a843;
+--gold3: #f5d070;
+--saffron: #e8650a;
+--saff2: #f9a825;
+--cream: #fdf6e3;
+--cream2: #faf0d0;
+--cream3: #f5e6b8;
+--brown: #5a3a0a;
+--brown2: #7a5020;
+--text: #3a1f00;
+--muted: #8a6030;
+--border: rgba(184,134,11,0.35);
+--card-bg: rgba(255,248,220,0.85);
+--white: #ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+font-family:'Cormorant Garamond',serif;
+background: linear-gradient(160deg, #fdf6e3 0%, #faf0cc 40%, #fde8c0 70%, #fdf0d8 100%);
+color:var(--text);
+min-height:100vh;
+overflow-x:hidden;
+}
+
+/* subtle mandala watermark */
+body::before{
+content:'';
+position:fixed;inset:0;
+background-image:url("data:image/svg+xml,%3Csvg width='160' height='160' viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23b8860b' stroke-width='0.4' opacity='0.08'%3E%3Ccircle cx='80' cy='80' r='70'/%3E%3Ccircle cx='80' cy='80' r='50'/%3E%3Ccircle cx='80' cy='80' r='30'/%3E%3Ccircle cx='80' cy='80' r='12'/%3E%3Cline x1='10' y1='80' x2='150' y2='80'/%3E%3Cline x1='80' y1='10' x2='80' y2='150'/%3E%3Cline x1='30' y1='30' x2='130' y2='130'/%3E%3Cline x1='130' y1='30' x2='30' y2='130'/%3E%3Cline x1='10' y1='55' x2='150' y2='105'/%3E%3Cline x1='10' y1='105' x2='150' y2='55'/%3E%3C/g%3E%3C/svg%3E");
+pointer-events:none;z-index:0;
+}
+
+/* ── JAI JINENDRA TOP BANNER ── */
+.jai-banner{
+position:relative;z-index:10;
+background:linear-gradient(135deg, #e8650a, #d4a020, #e8650a);
+text-align:center;padding:12px 20px;
+box-shadow:0 2px 12px rgba(232,101,10,0.3);
+}
+.jai-banner .jai-text{
+font-family:'Noto Sans Devanagari',sans-serif;
+font-size:clamp(1rem,3vw,1.5rem);
+font-weight:600;color:#fff;
+letter-spacing:0.15em;
+text-shadow:0 1px 8px rgba(0,0,0,0.25);
+animation:pulse 3s ease-in-out infinite;
+}
+.jai-banner .jai-sub{
+font-style:italic;font-size:0.8rem;
+color:rgba(255,255,255,0.85);letter-spacing:0.18em;margin-top:2px;
+}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.85}}
+
+/* ── HEADER ── */
+header{
+position:relative;z-index:10;
+text-align:center;
+padding:0 20px 36px;
+border-bottom:2px solid var(--gold2);
+background:linear-gradient(180deg, rgba(253,240,208,0) 0%, rgba(253,240,208,0.6) 100%);
+}
+
+/* MAHARAJ JI PHOTO SECTION */
+.maharaj-section{
+display:flex;flex-direction:column;align-items:center;
+padding:36px 20px 20px;
+}
+.maharaj-frame{
+width:180px;height:210px;
+border-radius:8px;
+border:4px solid var(--gold2);
+box-shadow:0 0 0 2px var(--saffron), 0 8px 32px rgba(184,134,11,0.35), 0 0 60px rgba(212,168,67,0.2);
+overflow:hidden;
+position:relative;
+background:#f5e8c0;
+}
+.maharaj-frame img{
+width:100%;height:100%;object-fit:cover;object-position:top center;
+display:block;
+}
+.maharaj-frame .img-fallback{
+display:none;
+width:100%;height:100%;
+align-items:center;justify-content:center;
+flex-direction:column;
+background:linear-gradient(135deg,#fdf6e3,#f5e0a0);
+font-size:5rem;
+}
+.maharaj-label{
+margin-top:10px;
+font-family:'Noto Sans Devanagari',sans-serif;
+font-size:1rem;color:var(--saffron);font-weight:600;
+letter-spacing:0.05em;text-align:center;
+}
+.maharaj-sub{font-size:0.8rem;color:var(--muted);font-style:italic;text-align:center}
+
+/* diyas row */
+.diyas{font-size:1.6rem;letter-spacing:0.3em;margin:14px 0 6px;animation:flicker 2s ease-in-out infinite alternate}
+@keyframes flicker{0%{filter:drop-shadow(0 0 6px #f9a825)}100%{filter:drop-shadow(0 0 14px #e8650a)}}
+
+.aum{
+font-size:3rem;display:block;margin-bottom:10px;
+font-family:'Noto Sans Devanagari',sans-serif;
+color:var(--saffron);
+filter:drop-shadow(0 2px 8px rgba(232,101,10,0.4));
+animation:pulse 3s ease-in-out infinite;
+}
+header h1{
+font-family:'Cinzel Decorative',serif;
+font-size:clamp(1.5rem,5vw,3rem);
+font-weight:900;
+background:linear-gradient(135deg,var(--saffron) 0%,var(--gold) 50%,var(--brown2) 100%);
+-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+letter-spacing:0.06em;line-height:1.2;margin-bottom:8px;
+}
+header .tagline{
+font-style:italic;color:var(--muted);font-size:1.05rem;letter-spacing:0.1em;
+}
+.gold-rule{
+display:flex;align-items:center;gap:12px;justify-content:center;
+margin:16px 0 0;color:var(--gold2);font-size:1.1rem;
+}
+.gold-rule::before,.gold-rule::after{
+content:'';width:80px;height:1.5px;
+background:linear-gradient(90deg,transparent,var(--gold2));
+}
+.gold-rule::after{background:linear-gradient(90deg,var(--gold2),transparent)}
+
+/* ── NAV ── */
+nav{
+position:sticky;top:0;z-index:50;
+background:rgba(253,246,227,0.96);
+backdrop-filter:blur(10px);
+border-bottom:2px solid var(--gold2);
+display:flex;justify-content:center;gap:8px;
+padding:12px 20px;flex-wrap:wrap;
+box-shadow:0 2px 16px rgba(184,134,11,0.12);
+}
+.nav-btn{
+font-family:'Cinzel Decorative',serif;
+font-size:0.72rem;padding:9px 22px;
+background:transparent;
+border:1.5px solid var(--border);
+color:var(--muted);cursor:pointer;border-radius:4px;
+transition:all 0.3s ease;letter-spacing:0.08em;
+}
+.nav-btn:hover,.nav-btn.active{
+background:linear-gradient(135deg,var(--saffron),var(--saff2));
+border-color:var(--saffron);
+color:#fff;
+box-shadow:0 4px 16px rgba(232,101,10,0.25);
+}
+
+/* ── SECTIONS ── */
+.section{display:none;position:relative;z-index:5;min-height:50vh}
+.section.active{display:block}
+.section-title{
+font-family:'Cinzel Decorative',serif;
+font-size:clamp(0.85rem,2.5vw,1.3rem);
+color:var(--brown);text-align:center;
+padding:28px 20px 22px;letter-spacing:0.12em;
+}
+.section-title span{color:var(--saffron)}
+
+/* ── TIRTHANKARA GRID ── */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(148px,1fr));
+gap:14px;padding:0 20px 70px;
+max-width:1200px;margin:0 auto;
+}
+.t-card{
+background:var(--card-bg);
+border:1.5px solid rgba(184,134,11,0.28);
+border-radius:8px;padding:18px 10px 14px;
+text-align:center;cursor:pointer;
+transition:all 0.32s cubic-bezier(0.25,0.46,0.45,0.94);
+position:relative;overflow:hidden;
+animation:fadeUp 0.4s ease backwards;
+box-shadow:0 2px 10px rgba(184,134,11,0.1);
+}
+.t-card::before{
+content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
+background:linear-gradient(90deg,var(--saffron),var(--saff2),var(--saffron));
+transform:scaleX(0);transition:transform 0.3s ease;
+}
+.t-card:hover{
+transform:translateY(-5px);border-color:var(--gold2);
+box-shadow:0 10px 30px rgba(184,134,11,0.22),0 0 0 1px rgba(212,168,67,0.35);
+background:#fff9ec;
+}
+.t-card:hover::before{transform:scaleX(1)}
+.c-num{font-family:'Cinzel Decorative',serif;font-size:0.53rem;color:var(--muted);letter-spacing:0.2em;margin-bottom:6px;display:block}
+.c-sym{font-size:2.2rem;margin-bottom:9px;display:block}
+.c-name{font-family:'Cinzel Decorative',serif;font-size:0.67rem;color:var(--brown);font-weight:700;letter-spacing:0.04em;margin-bottom:3px;line-height:1.3}
+.c-hindi{font-family:'Noto Sans Devanagari',sans-serif;font-size:0.83rem;color:var(--saffron);font-weight:500}
+.c-emblem{font-size:0.58rem;color:var(--muted);margin-top:4px;font-style:italic}
+
+/* ── BHAJAN GRID ── */
+.bh-grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+gap:14px;padding:0 20px 70px;
+max-width:980px;margin:0 auto;
+}
+.bh-card{
+background:var(--card-bg);
+border:1.5px solid rgba(232,101,10,0.28);
+border-radius:8px;padding:22px 18px;cursor:pointer;
+transition:all 0.3s ease;position:relative;overflow:hidden;
+animation:fadeUp 0.4s ease backwards;
+box-shadow:0 2px 10px rgba(232,101,10,0.08);
+}
+.bh-card::after{
+content:'';position:absolute;top:0;left:0;right:0;height:3px;
+background:linear-gradient(90deg,var(--saffron),var(--saff2));
+transform:scaleX(0);transform-origin:left;transition:transform 0.3s ease;
+}
+.bh-card:hover{border-color:var(--saffron);transform:translateY(-4px);box-shadow:0 8px 28px rgba(232,101,10,0.18);background:#fff9ec}
+.bh-card:hover::after{transform:scaleX(1)}
+.bh-sym{font-size:2.2rem;display:block;margin-bottom:10px}
+.bh-card h3{font-family:'Cinzel Decorative',serif;font-size:0.75rem;color:var(--brown);margin-bottom:5px;letter-spacing:0.05em}
+.bh-hindi{font-family:'Noto Sans Devanagari',sans-serif;font-size:0.92rem;color:var(--saffron);font-weight:500;margin-bottom:6px}
+.bh-desc{font-size:0.78rem;color:var(--muted);font-style:italic;line-height:1.5}
+
+/* ── CONTENT VIEW ── */
+.content-view{
+display:none;max-width:740px;margin:0 auto;
+padding:0 24px 90px;position:relative;z-index:5;
+}
+.content-view.visible{display:block;animation:fadeUp 0.45s ease forwards}
+
+.back-btn{
+display:inline-flex;align-items:center;gap:8px;
+font-family:'Cormorant Garamond',serif;font-size:0.95rem;
+color:var(--muted);cursor:pointer;border:none;background:none;
+padding:18px 0;transition:color 0.2s;letter-spacing:0.05em;
+}
+.back-btn:hover{color:var(--saffron)}
+.back-btn::before{content:'←';font-size:1.1rem}
+
+.ch-header{
+text-align:center;padding:20px 0 28px;
+border-bottom:2px solid var(--gold2);
+margin-bottom:32px;
+background:linear-gradient(135deg,rgba(255,248,220,0.6),rgba(253,240,200,0.4));
+border-radius:8px;padding:24px 20px;
+}
+.ch-header .big-sym{font-size:4rem;display:block;margin-bottom:10px}
+.ch-header h2{
+font-family:'Cinzel Decorative',serif;
+font-size:clamp(1.1rem,4vw,1.9rem);
+color:var(--brown);margin-bottom:5px;
+}
+.ch-header .h-title{
+font-family:'Noto Sans Devanagari',sans-serif;
+font-size:1.2rem;color:var(--saffron);font-weight:500;
+}
+.ch-header .ch-sub{color:var(--muted);font-size:0.88rem;margin-top:7px;letter-spacing:0.08em;font-style:italic}
+
+.v-label{
+font-family:'Cinzel Decorative',serif;font-size:0.6rem;
+color:var(--saffron);letter-spacing:0.22em;
+margin:28px 0 10px;text-align:center;
+}
+.doha-box{
+background:linear-gradient(135deg,rgba(255,248,220,0.9),rgba(253,240,200,0.7));
+border-left:4px solid var(--saffron);border-radius:0 6px 6px 0;
+padding:18px 22px;margin:0 0 10px;
+box-shadow:0 2px 12px rgba(184,134,11,0.1);
+}
+.verse-text{
+font-family:'Noto Sans Devanagari',sans-serif;
+line-height:2.2;font-size:1.05rem;color:var(--text);
+text-align:center;padding:0 4px;font-weight:400;
+}
+.meaning{
+background:rgba(255,255,255,0.6);
+border:1px solid rgba(184,134,11,0.2);
+border-radius:6px;padding:12px 18px;
+font-style:italic;color:var(--muted);font-size:0.88rem;line-height:1.65;
+}
+.verse-block{margin-bottom:22px}
+
+/* ── SCROLL TOP ── */
+#scrollBtn{
+position:fixed;bottom:28px;right:28px;width:44px;height:44px;
+background:linear-gradient(135deg,var(--saffron),var(--saff2));
+border:none;color:#fff;border-radius:50%;cursor:pointer;
+font-size:1.1rem;display:flex;align-items:center;justify-content:center;
+z-index:200;transition:all 0.3s;opacity:0;pointer-events:none;
+box-shadow:0 4px 16px rgba(232,101,10,0.4);
+}
+#scrollBtn.vis{opacity:1;pointer-events:all}
+#scrollBtn:hover{transform:translateY(-3px);box-shadow:0 6px 20px rgba(232,101,10,0.5)}
+
+/* ── FOOTER ── */
+footer{
+position:relative;z-index:5;text-align:center;
+padding:32px 20px 24px;
+border-top:2px solid var(--gold2);
+background:linear-gradient(180deg,rgba(253,240,208,0.5),rgba(253,240,208,0.9));
+}
+footer .f-jai{
+font-family:'Noto Sans Devanagari',sans-serif;
+font-size:1.3rem;color:var(--saffron);display:block;
+margin-bottom:6px;letter-spacing:0.12em;font-weight:600;
+animation:pulse 3s ease-in-out infinite;
+}
+footer .f-quote{
+font-style:italic;color:var(--muted);font-size:0.88rem;
+margin-bottom:12px;letter-spacing:0.06em;
+}
+footer .f-credit{
+font-family:'Cinzel Decorative',serif;font-size:0.65rem;
+color:var(--gold);letter-spacing:0.2em;
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(16px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+@media(max-width:600px){
+.grid{grid-template-columns:repeat(2,1fr);gap:10px;padding:0 12px 50px}
+.bh-grid{grid-template-columns:1fr;padding:0 12px 50px}
+.content-view{padding:0 14px 70px}
+.maharaj-frame{width:150px;height:175px}
+header h1{font-size:1.6rem}
+}
+</style>
+</head>
+<body>
+
+<!-- JAI JINENDRA BANNER -->
+<div class="jai-banner">
+<div class="jai-text">🙏 जय जिनेन्द्र 🙏</div>
+<div class="jai-sub">Jai Jinendra — Victory to the Conquerors of the Self</div>
+</div>
+
+<!-- HEADER -->
+<header>
+<div class="maharaj-section">
+<div class="maharaj-frame" id="maharajFrame">
+<!-- Mahavira image from Wikimedia Commons (public domain) -->
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Mahavira_silver_statue.jpg/400px-Mahavira_silver_statue.jpg"
+alt="Bhagwan Mahavira"
+onerror="this.style.display='none';document.getElementById('imgFallback').style.display='flex'"
+/>
+<div class="img-fallback" id="imgFallback" style="display:none;width:100%;height:100%;align-items:center;justify-content:center;flex-direction:column;background:linear-gradient(135deg,#fdf6e3,#f5e0a0);">
+<span style="font-size:5rem">🦁</span>
+<span style="font-size:0.75rem;color:#8a6030;font-style:italic;margin-top:6px">Bhagwan Mahavira</span>
+</div>
+</div>
+<div class="maharaj-label">भगवान महावीर स्वामी</div>
+<div class="maharaj-sub">24th Tirthankara · Veer Prabhu</div>
+</div>
+
+<div class="diyas">🪔 🪔 🪔</div>
+<span class="aum">ॐ</span>
+<h1>जैन भक्ति मंदिर</h1>
+<p class="tagline">24 Tirthankaras · Chalisas · Sacred Bhajans</p>
+<div class="gold-rule">✦</div>
+</header>
+
+<!-- NAV -->
+<nav>
+<button class="nav-btn active" data-sec="tirth" onclick="showSection('tirth',this)">🙏 24 Tirthankaras</button>
+<button class="nav-btn" data-sec="bhajan" onclick="showSection('bhajan',this)">🎵 Sacred Bhajans</button>
+</nav>
+
+<!-- TIRTHANKARA SECTION -->
+<div id="tirth" class="section active">
+<p class="section-title">✦ Select a Tirthankara to read their <span>Chalisa</span> ✦</p>
+<div class="grid" id="tirthGrid"></div>
+</div>
+
+<!-- BHAJAN SECTION -->
+<div id="bhajan" class="section">
+<p class="section-title">✦ Sacred <span>Hymns & Stotras</span> ✦</p>
+<div class="bh-grid" id="bhajanGrid"></div>
+</div>
+
+<!-- CONTENT VIEW -->
+<div class="content-view" id="contentView">
+<button class="back-btn" onclick="closeContent()"> Go Back</button>
+<div id="contentInner"></div>
+</div>
+
+<button id="scrollBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- FOOTER -->
+<footer>
+<div class="diyas">🪔 🪔 🪔</div>
+<span class="f-jai">जय जिनेन्द्र 🙏</span>
+<p class="f-quote">Parasparopagraho Jīvānām — All life is interdependent</p>
+<p class="f-credit">✦ Made with devotion by Adhyayan ✦</p>
+</footer>
+
+<script>
+// ═══ TIRTHANKARAS DATA ═══
+const T = [
+{n:1, name:"Rishabhanatha", hindi:"ऋषभनाथ (आदिनाथ)", sym:"🐂", emblem:"Bull"},
+{n:2, name:"Ajitanatha", hindi:"अजितनाथ", sym:"🐘", emblem:"Elephant"},
+{n:3, name:"Sambhavanatha", hindi:"संभवनाथ", sym:"🐴", emblem:"Horse"},
+{n:4, name:"Abhinandananatha", hindi:"अभिनन्दननाथ", sym:"🐒", emblem:"Monkey"},
+{n:5, name:"Sumatinatha", hindi:"सुमतिनाथ", sym:"🦢", emblem:"Curlew"},
+{n:6, name:"Padmaprabha", hindi:"पद्मप्रभु", sym:"🪷", emblem:"Red Lotus"},
+{n:7, name:"Suparshvanatha", hindi:"सुपार्श्वनाथ", sym:"卐", emblem:"Swastika"},
+{n:8, name:"Chandraprabha", hindi:"चन्द्रप्रभु", sym:"🌙", emblem:"Moon"},
+{n:9, name:"Suvidhinatha", hindi:"सुविधिनाथ", sym:"🐬", emblem:"Dolphin"},
+{n:10, name:"Shitalanatha", hindi:"शीतलनाथ", sym:"✡", emblem:"Shrivatsa"},
+{n:11, name:"Shreyamsanatha", hindi:"श्रेयांसनाथ", sym:"🦏", emblem:"Rhinoceros"},
+{n:12, name:"Vasupujya", hindi:"वासुपूज्य", sym:"🐃", emblem:"Buffalo"},
+{n:13, name:"Vimalanatha", hindi:"विमलनाथ", sym:"🐗", emblem:"Boar"},
+{n:14, name:"Anantanatha", hindi:"अनन्तनाथ", sym:"🦅", emblem:"Falcon"},
+{n:15, name:"Dharmanatha", hindi:"धर्मनाथ", sym:"⚡", emblem:"Vajra"},
+{n:16, name:"Shantinatha", hindi:"शांतिनाथ", sym:"🦌", emblem:"Deer"},
+{n:17, name:"Kunthunatha", hindi:"कुंथुनाथ", sym:"🐐", emblem:"Goat"},
+{n:18, name:"Aranatha", hindi:"अरनाथ", sym:"🐟", emblem:"Fish"},
+{n:19, name:"Mallinatha", hindi:"मल्लिनाथ", sym:"🏺", emblem:"Pot"},
+{n:20, name:"Munisuvrata", hindi:"मुनिसुव्रत", sym:"🐢", emblem:"Tortoise"},
+{n:21, name:"Naminatha", hindi:"नमिनाथ", sym:"🔵", emblem:"Blue Lotus"},
+{n:22, name:"Neminatha", hindi:"नेमिनाथ", sym:"🐚", emblem:"Conch"},
+{n:23, name:"Parshvanatha", hindi:"पार्श्वनाथ", sym:"🐍", emblem:"Serpent"},
+{n:24, name:"Mahavira", hindi:"महावीर स्वामी", sym:"🦁", emblem:"Lion"},
+];
+
+function ordinal(n){
+const h=['','प्रथम','द्वितीय','तृतीय','चतुर्थ','पंचम','षष्ठ','सप्तम','अष्टम','नवम','दशम',
+'एकादश','द्वादश','त्रयोदश','चतुर्दश','पंचदश','षोडश','सप्तदश','अष्टादश','उन्नीसवें','बीसवें',
+'इक्कीसवें','बाईसवें','तेईसवें','चौबीसवें'];
+return h[n]||n+'वें';
+}
+
+function makeChalisa(t){
+const special={
+1:[
+{lbl:"दोहा — मंगलाचरण",
+txt:`श्री ऋषभदेव को नमन करूँ, शीश नवाऊँ आज।\nप्रथम तीर्थंकर जगत के, प्रभु हैं सबके राज॥`,
+mn:"I bow to Bhagwan Rishabhadeva, the first Tirthankara, Lord of all worlds."},
+{lbl:"चौपाई 1–2",
+txt:`आदिनाथ ऋषभदेव स्वामी, जगत के प्रभु अंतर्यामी।\nइक्ष्वाकु वंश जन्मे महान, किया अहिंसा का गुणगान॥\nमाता मरुदेवा के लाल, पिता नाभिराज दीनदयाल।\nअयोध्या नगरी में प्रकाश, किया मोक्ष का नव इतिहास॥`,
+mn:"Born to Marudeva and Nabhiraj in Ayodhya's Ikshvaku dynasty, he sang the glory of non-violence and wrote a new chapter in the history of liberation."},
+{lbl:"चौपाई 3–4",
+txt:`कैलाश पर्वत पर ध्यान लगाया, अष्ट कर्मों को दूर भगाया।\nकेवलज्ञान पाया अपरम्पार, किया जगत का भव से उद्धार॥\nनग्न दिगम्बर मुनि बन जाओ, मोह माया से नाता तोड़ो।\nवीतरागी होकर जग दिखाओ, जन्म मरण के बंधन छोड़ो॥`,
+mn:"Attaining infinite Keval Jnana on Kailash, destroying eight karmas, liberating the world as a Digambara ascetic, cutting all bonds of birth and death."},
+{lbl:"चौपाई 5–6",
+txt:`अहिंसा परमो धर्म सिखाया, सत्य का मार्ग जगत दिखाया।\nतप और त्याग का पाठ पढ़ाया, जैन धर्म की नींव बनाया॥\nशासन देवी चक्रेश्वरी माता, ऋषभ प्रभु की सेवक ज्ञाता।\nभक्त जनों की सुनो पुकारा, दो आशीर्वाद हमको न्यारा॥`,
+mn:"Teaching Ahimsa Paramo Dharma and the path of truth, penance, and renunciation — laying the very foundation of Jain Dharma with Chakreshvari as the presiding deity."},
+{lbl:"चौपाई 7–8",
+txt:`राज पाट सब छोड़ा एक दिन, तप की राह पकड़ी उस क्षण।\nभरत चक्रवर्ती को दिया राज, स्वयं किया मोक्ष का काज॥\nचालीस हजार मुनि संग थे, गणधर ऋषभसेन महान।\nसमवसरण में बैठ उपदेश, दिया सभी को परम ज्ञान॥`,
+mn:"Renouncing the empire to Chakravarti Bharat, with 40,000 monks and Gandhara Rishabhsen, giving supreme discourse in Samavasarana."},
+{lbl:"दोहा — समापन",
+txt:`ऋषभ देव की शरण में, मैं आया हूँ आज।\nपाप ताप सब दूर हों, पूरे मेरे काज॥`,
+mn:"I have taken refuge at Rishabhdev's feet. May all sins vanish and all purposes be fulfilled."}
+],
+23:[
+{lbl:"दोहा — मंगलाचरण",
+txt:`पार्श्वनाथ प्रभु को नमूँ, त्रिभुवन के भगवान।\nनाग फणों की छाया में, देते हो वरदान॥`,
+mn:"I bow to Parshvanatha, Lord of three worlds, who sits under serpent hoods, granting blessings."},
+{lbl:"चौपाई 1–2",
+txt:`पार्श्वनाथ तेईसवें जिनवर, काशी नगरी के राजकुमार।\nमाता वामा के सुत सुखकारी, पिता अश्वसेन दीनदयाल॥\nनाग फण से आच्छादित स्वामी, धरणेन्द्र पद्मावती नामी।\nशासन देव करते सेवा, भक्त जनों की पूरें देवा॥`,
+mn:"23rd Tirthankara, prince of Varanasi, son of Vama and Ashvasen, with Dharanendra and Padmavati as attendant deities."},
+{lbl:"चौपाई 3–4",
+txt:`वन में जाकर तप किया भारी, चार माह में केवल पाया।\nसम्मेद शिखर पर पहुँच गए, निर्वाण का पद तब पाया॥\nचार व्रत का उपदेश दिया, अहिंसा सत्य अस्तेय बताया।\nब्रह्मचर्य का मार्ग दिखाया, पंच महाव्रत की नींव बनाया॥`,
+mn:"After four months of deep penance, attaining Keval Jnana and Nirvana at Sammed Shikhar. Teaching four vows that Mahavira would extend to five."},
+{lbl:"चौपाई 5–6",
+txt:`काल केतु राक्षस ने सताया, तभी धरणेन्द्र वहाँ आया।\nनाग फणों से बनाई छाया, प्रभु पर प्रेम वर्षा बरसाया॥\nकमठ के जीव ने बाधा डाली, तप से प्रभु ने जीत संभाली।\nकरुणा क्षमा थी अपरम्पार, भक्तों का किया बेड़ा पार॥`,
+mn:"When demons attacked, Dharanendra sheltered the Lord with serpent hoods — compassion and forgiveness were boundless, carrying devotees across the ocean of existence."},
+{lbl:"दोहा — समापन",
+txt:`पार्श्व चरण में शीश धरूँ, जोड़ूँ दोनों हाथ।\nसंकट सारे दूर हों, हो प्रभु मेरे साथ॥`,
+mn:"Bowing at Parshvanatha's feet with joined hands, may all troubles vanish and the Lord always be with me."}
+],
+24:[
+{lbl:"दोहा — मंगलाचरण",
+txt:`महावीर जिन को नमूँ, वर्धमान महान।\nचौबीसवें तीर्थंकर हो, दो ज्ञान कल्याण॥`,
+mn:"I bow to Mahavira Jina, the great Vardhamana, the 24th Tirthankara — grant wisdom and liberation."},
+{lbl:"चौपाई 1–2",
+txt:`वैशाली में जन्मे महावीर, क्षत्रियकुण्ड के राजकुमार।\nमाता त्रिशला के लाल थे, पिता सिद्धार्थ थे गुणागार॥\nतीस वर्ष गृहस्थ में रहे, फिर त्याग किया संसार।\nबारह वर्ष किया कठिन तप, पाया केवलज्ञान अपार॥`,
+mn:"Born in Vaishali to Trishala and Siddhartha, leaving home at 30, attaining Keval Jnana after 12 years of austere penance."},
+{lbl:"चौपाई 3–4",
+txt:`केवलज्ञान के बाद उपदेश, दिया सभी को परम संदेश।\nपाँच महाव्रत का पाठ पढ़ाया, अहिंसा धर्म फिर से सजाया॥\nइन्द्रभूति गणधर के संग, फैलाया जैन धर्म का रंग।\nसमवसरण में बैठ के भाषण, किया तीर्थ का उत्तम दर्शन॥`,
+mn:"After Keval Jnana, with chief Gandhara Indrabhuti, preaching five great vows and reviving eternal Jain Dharma in Samavasarana."},
+{lbl:"चौपाई 5–6",
+txt:`नग्न दिगम्बर रहते स्वामी, ममता और मोह से बेनामी।\nकान में कील ठोकी फिर भी, मौन में रहे महाविरामी॥\nपाँच इन्द्रियों पर विजय पाई, मन वचन काय शुद्ध बनाई।\nइसीलिए महावीर कहलाए, जिन का खिताब जग में पाए॥`,
+mn:"The naked Digambara Lord, unattached to ego, silent even with nails pierced in ears — conquering five senses, thus named Mahavira, the Great Hero."},
+{lbl:"चौपाई 7–8",
+txt:`पावापुरी में मोक्ष को पाया, दीपावली की उस रात को।\nआत्मा हुई सिद्ध शिला पर, मिटा सब माया का फांस को॥\nआज भी पावापुरी में दर्शन, जल मंदिर का है पावन।\nभक्त लाखों दर्शन को आते, मन में शांति शीतल पाते॥`,
+mn:"Attaining Nirvana at Pawapuri on Diwali night. The Jal Mandir stands there today, where millions of devotees receive peace and liberation."},
+{lbl:"दोहा — समापन",
+txt:`महावीर की शरण में, आया हूँ मैं आज।\nजीव अहिंसा पालूँ, पूरे हों सब काज॥`,
+mn:"I have come to Mahavira's refuge — may I practice Ahimsa towards all beings and all purposes be fulfilled."}
+]
+};
+
+if(special[t.n]) return special[t.n];
+
+return [
+{lbl:"दोहा — मंगलाचरण",
+txt:`${t.hindi} को नमन करूँ, शीश नवाऊँ आज।\n${ordinal(t.n)} तीर्थंकर जगत के, दो मोक्ष और साज॥`,
+mn:`I bow to ${t.name}, the ${ordinal(t.n)} Tirthankara, today. Grant liberation and all goodness.`},
+{lbl:"चौपाई 1–2",
+txt:`${t.hindi} जिनवर महान, त्रिभुवन पूजित दीन दयाल।\nकर्म कटाए, मोक्ष सिधाए, दिव्य ध्वनि से करें निहाल॥\nचिह्न ${t.emblem} लिए पावन, रत्नत्रय का दिया प्रमाण।\nसम्यक दर्शन ज्ञान चरित्र, यही है मुक्ति का विधान॥`,
+mn:`${t.name}, the great Jina, worshipped in all three worlds, carrying the emblem of ${t.emblem}, teaching the three jewels: Right Faith, Right Knowledge, Right Conduct.`},
+{lbl:"चौपाई 3–4",
+txt:`वन में जाकर तप किया भारी, रात दिन ध्यान में ही रहे।\nकेवलज्ञान को पाया आखिर, सब जग को सच्चाई कहे॥\nसमवसरण में बैठ उपदेश, दिया सभी को ज्ञान विशेष।\nदेव असुर नर सब मिल आए, सुना प्रभु का दिव्य संदेश॥`,
+mn:"After deep forest penance, attaining Keval Jnana, giving divine discourse in Samavasarana to gods, demons, and humans alike."},
+{lbl:"चौपाई 5–6",
+txt:`अहिंसा का दिया संदेश, सत्य और करुणा का आदेश।\nचोरी ना करना यह बताया, परिग्रह से नाता छुड़ाया॥\nपाँच महाव्रत पालन करके, मुनिवर होते हैं पावन।\nभक्त जन इनकी भक्ति करके, पाते हैं मन में चैन अमन॥`,
+mn:"Teaching non-violence, truth, non-stealing, non-attachment — the five great vows through which monks become pure and devotees find inner peace."},
+{lbl:"चौपाई 7–8",
+txt:`सम्मेद शिखर या अष्टापद पर, या निज तीरथ पर शिला पर।\nनिर्वाण पाया प्रभु ने जाकर, हुए सिद्ध अविनाशी होकर॥\nआज भी प्रभु के चरण में, लाखों भक्त शीश नवाते।\nदर्शन करके पाप घटाते, भव सागर से पार हो जाते॥`,
+mn:"Attaining Nirvana at sacred sites, becoming eternal Siddha. Today millions bow at these holy feet, crossing the ocean of worldly existence."},
+{lbl:"दोहा — समापन",
+txt:`${t.hindi} के चरण में, शीश धरूँ मैं आज।\nसंकट सब हों दूर प्रभु, पूरे हों सब काज॥`,
+mn:`Bowing at the feet of ${t.name} — may all troubles vanish and all purposes be fulfilled.`}
+];
+}
+
+// ═══ BHAJANS DATA ═══
+const bhajans=[
+{sym:"🌟",name:"Bhaktamara Stotra",hindi:"भक्तामर स्तोत्र",
+desc:"48-verse hymn by Acharya Mantungasuri — most sacred Jain prayer",
+verses:[
+{lbl:"श्लोक 1 — मंगलाचरण",
+txt:`भक्तामर-प्रणत-मौलि-मणि-प्रभाणाम्\nउद्योतकं दलित-पाप-तमोवितानम्।\nसम्यक्-प्रणम्य जिन-पाद-युगं युगादा-\nवालम्बनं भव-जले पततां जनानाम्॥`,
+mn:"The radiance of the jewels in the crowns of worshipping gods dispels the darkness of sin. I bow to the twin feet of the Jina — support for those drowning in the ocean of rebirth."},
+{lbl:"श्लोक 2",
+txt:`यः संस्तुतः सकल-वाङ्मय-तत्त्वबोधा-\nदुद्भूत-बुद्धि-पटुभिः सुरलोक-नाथैः।\nस्तोत्रैर्जगत्-त्रितय-चित्त-हरैर्उदारैः\nस्तोष्ये किलाहमपि तं प्रथमं जिनेन्द्रम्॥`,
+mn:"He who is praised by the lords of heaven with noble hymns that captivate all three worlds — I too shall praise that First Jina."},
+{lbl:"श्लोक 5 — भक्ति शक्ति",
+txt:`अल्पश्रुतं श्रुतवतां परिहास-धाम\nत्वद्-भक्ति-रेव मुखरी-कुरुते बलान्माम्।\nयत्-कोकिलः किल मधौ मधुरं विरौति\nतस्यैव पुष्पिति-शाखिनः प्रसादमेव॥`,
+mn:"My little learning is laughed at by the learned, yet devotion to You forces my tongue to speak. It is by the grace of the blossoming tree alone that the cuckoo sings sweetly."},
+{lbl:"श्लोक 14",
+txt:`चित्रं किमत्र यदि ते त्रिदशाङ्गनाभिर्\nनीतं मनागपि मनो न विकार-मार्गम्।\nकल्पान्त-काल-मरुता चलिताचलेन\nकिं मन्दराद्रि-शिखरं चलितं कदाचित्॥`,
+mn:"Is it any wonder that celestial nymphs could not disturb your mind? Can the peak of Mount Meru be shaken by the wind that overturns mountains at the end of an aeon?"},
+{lbl:"श्लोक 48 — समापन",
+txt:`इत्येष तव स्तवः स्तवन-गोचरातीत!\nसत्ता-गुणस्य स-कलस्य पुरः कृतोऽयम्।\nयः पठ्यते तव सकाशमुपागतानां\nतेषां भवाब्धि-तरणे भव-तारणं स्यात्॥`,
+mn:"Thus this praise is composed before Your presence, O Lord beyond all praise — may it serve as a boat for crossing the ocean of worldly existence for all who recite it."}
+]
+},
+{sym:"🕉",name:"Namokar Mantra",hindi:"णमोकार महामंत्र",
+desc:"The supreme Jain prayer — salutation to five supreme beings",
+verses:[
+{lbl:"णमोकार मंत्र — पूर्ण पाठ",
+txt:`णमो अरिहंताणं\nणमो सिद्धाणं\nणमो आइरियाणं\nणमो उवज्झायाणं\nणमो लोए सव्व साहूणं\nएसो पंच णमोक्कारो\nसव्वपावप्पणासणो\nमंगलाणं च सव्वेसिं\nपढमं हवइ मंगलं`,
+mn:"Salutation to the Arihantas. Salutation to the Siddhas. Salutation to the Acharyas. Salutation to the Upadhyayas. Salutation to all Sadhus. This fivefold salutation destroys all sins and is the foremost of all auspicious mantras."},
+{lbl:"पाँच परमेष्ठी",
+txt:`अरिहंत — जिन्होंने राग-द्वेष जीत लिया\nसिद्ध — जो मोक्ष प्राप्त कर चुके हैं\nआचार्य — जो साधु-संघ का नेतृत्व करते हैं\nउपाध्याय — जो शास्त्रों का अध्यापन करते हैं\nसाधु — जो पाँच महाव्रत पालन करते हैं`,
+mn:"Arihantas conquered inner enemies. Siddhas are liberated. Acharyas lead the monastic community. Upadhyayas teach the scriptures. Sadhus observe five great vows."},
+{lbl:"महत्व",
+txt:`यह मंत्र किसी व्यक्ति की पूजा नहीं,\nबल्कि आत्मा के उन गुणों की वंदना है\nजो हर जीव में विकसित हो सकते हैं।\nणमोकार मंत्र — सर्व पापों का नाशक\nऔर सभी मंगलों में प्रथम मंगल॥`,
+mn:"This mantra salutes qualities that can be developed in every soul — it is the destroyer of all sins and foremost of all auspicious utterances."}
+]
+},
+{sym:"🌺",name:"Uvasaggaharam Stotra",hindi:"उवसग्गहरं स्तोत्र",
+desc:"Hymn to Parshvanatha by Bhadrabahu — removes all obstacles",
+verses:[
+{lbl:"गाथा 1",
+txt:`उवसग्गहरं पासं, पासं वंदामि कम्म-घण-मुक्कं।\nविसहर-विस-णिण्णासं, मंगल-कल्लाण-आवासं॥`,
+mn:"I worship Parshva who removes calamities, freed from dense karmas, who destroys snake-poison, who is the abode of auspiciousness and well-being."},
+{lbl:"गाथा 2",
+txt:`विसहर-फुलिंग-मंतं, कंठे धारेइ जो सया मणुओ।\nतस्स गह-रोग-मारी, दुट्ठ-जरा जंति उवसामं॥`,
+mn:"The person who always wears on their neck the mantra that burns snake-poison like fire — their planetary afflictions, diseases, epidemics, and stubborn fevers subside."},
+{lbl:"गाथा 3–4",
+txt:`चिट्ठउ दूरे मंतो, तुज्झ पणामो वि बहु-फलो होइ।\nनर-तिरिएसु वि जीवा, पावंति न दुक्ख-दोगच्चं॥\nतुह सम्मत्ते लद्धे, चिंतामणि-कप्पवयस-संपत्ती।\nणट्ठा भव-दुहखसेणा, जायइ सुह-बोहि-लाभो य॥`,
+mn:"Even your mere salutation yields abundant fruit. Upon attaining right faith in you, the wish-fulfilling gem is obtained, the army of worldly misery is destroyed, and enlightenment is gained."},
+{lbl:"गाथा 5 — फल",
+txt:`एअं संतुट्ठो हिययं, जो सुणेइ तस्स पावकम्माणं।\nखिप्पं पाव-विणासो, होइ सुरिंद-मणुसिंद-नमिओ॥`,
+mn:"Whosoever listens to this stotra with a contented heart — their evil karmas are quickly destroyed, and they become worshipped by the lords of gods and humans."}
+]
+},
+{sym:"☀️",name:"Aadinath Stavan",hindi:"आदिनाथ स्तवन",
+desc:"Morning prayer to the first Tirthankara Rishabhadeva",
+verses:[
+{lbl:"स्तवन 1",
+txt:`आदिनाथ प्रभु नमो नमो, ऋषभदेव नमो नमो।\nप्रथम तीर्थंकर पावन, त्रिभुवन स्वामी नमो॥\nनाभिराज के नन्दन हो, मरुदेवा के लाल।\nइक्ष्वाकु वंश के गौरव, कुल के दीपक आप॥`,
+mn:"Salutations to Adinath Prabhu, to Rishabhadeva. First Tirthankara, Lord of three worlds. Son of Nabhiraj and Marudeva, glory of the Ikshvaku dynasty."},
+{lbl:"स्तवन 2",
+txt:`कैलाश पर्वत राज से, मोक्ष लिया आपने।\nअष्ट कर्म नाश करके, सिद्ध हुए आपने॥\nशत इन्द्र वंदन करते, देव पूजते आपको।\nत्रिलोकनाथ कहलाते, जय हो स्वामी आपको॥`,
+mn:"From Mount Kailash you attained liberation, destroying all eight karmas. Hundreds of Indras worship you, O Lord of three worlds — victory to you!"},
+{lbl:"प्रार्थना",
+txt:`हम भक्त आए शरण में, दीनन पर दया करो।\nभव-भव के पाप हमारे, प्रभु अब क्षमा करो॥\nमोक्ष मार्ग दिखलाओ, रत्नत्रय दान दो।\nआदिनाथ के चरणों में, जीवन अर्पण हो॥`,
+mn:"We devotees seek your refuge — have compassion, forgive all sins of many lives. Show the path to liberation, grant the three jewels — may our lives be dedicated at Adinath's feet."}
+]
+},
+{sym:"🦁",name:"Mahavira Bhajan",hindi:"महावीर वंदना",
+desc:"Devotional song celebrating Bhagwan Mahavira — the Great Hero",
+verses:[
+{lbl:"वंदना 1",
+txt:`जय महावीर जय महावीर, जय जिनवर महावीर।\nवीर जन्मे वैशाली में, अहिंसा के वीर॥\nत्रिशला माँ की गोद में, सिद्धार्थ के लाल।\nचौबीसवें तीर्थंकर बने, भव का काटा जाल॥`,
+mn:"Victory to Mahavira, hero of non-violence born in Vaishali. Son of Trishala and Siddhartha, the 24th Tirthankara who cut the web of worldly existence."},
+{lbl:"वंदना 2 — संदेश",
+txt:`जियो और जीने दो यह, दिया संदेश महान।\nसब जीवों में आत्मा है, एक समान॥\nहिंसा से घृणा करो, प्रेम फैलाओ।\nस्याद्वाद का सिद्धांत, जग को समझाओ॥`,
+mn:"'Live and let live' — every being has an equally worthy soul. Abhor violence, spread love, teach Syadvada (many-sidedness) to the world."},
+{lbl:"प्रार्थना",
+txt:`वंदना करूँ मैं तेरी, महावीर भगवान।\nतेरी भक्ति में रमकर, पाऊँ सच्चा ज्ञान॥\nअहिंसा परमो धर्म, यह जग में फैलाओ।\nसत्य और करुणा का, पथ सभी को दिखाओ॥`,
+mn:"I worship you, Bhagwan Mahavira. Immersed in your devotion, may I attain true knowledge. Spread Ahimsa Paramo Dharma — show everyone the path of truth and compassion."}
+]
+},
+{sym:"💧",name:"Shantinatha Bhajan",hindi:"शांतिनाथ भजन",
+desc:"Peaceful prayer to the 16th Tirthankara Shantinatha",
+verses:[
+{lbl:"भजन 1",
+txt:`शांतिनाथ प्रभु शांति दो, मन को दो विश्राम।\nसोलहवें तीर्थंकर प्रभु, जपते हैं सब नाम॥\nहस्तिनापुर में जन्मे, विश्वसेन के लाल।\nअच्छिरा माता की गोद के, प्रभु तुम दीनदयाल॥`,
+mn:"O Shantinatha, grant peace, give rest to the mind. 16th Tirthankara born in Hastinapur to Vishvasen and Acchira."},
+{lbl:"भजन 2",
+txt:`हिरण चिह्न लिए प्रभु, मृग की तरह निर्मल।\nशक्र इन्द्र पूजते हैं, देते हो सुख सकल॥\nचक्रवर्ती बनकर फिर, वैराग्य धर लिया।\nमोक्ष की राह चले, भव का अंत किया॥`,
+mn:"Bearing the deer emblem, pure as a deer, worshipped by Indra. After being a Chakravarti emperor, renouncing all to attain liberation."},
+{lbl:"प्रार्थना",
+txt:`शांति दो मन को प्रभु, कलह दूर भगाओ।\nपरिवार में सुख हो, रोग दूर जाओ॥\nतेरी शरण में आया हूँ, दीन तेरा बालक।\nशांतिनाथ की कृपा से, बनूँ सुखी पलक॥`,
+mn:"Grant peace to the mind, drive away conflict, bring happiness to the family, remove illness. I am your humble child — by Shantinatha's grace, may I become joyful."}
+]
+},
+{sym:"🔔",name:"Neminatha Stavan",hindi:"नेमिनाथ स्तवन",
+desc:"Prayer to the 22nd Tirthankara who renounced marriage for compassion",
+verses:[
+{lbl:"स्तवन 1",
+txt:`नेमिनाथ को वंदन हमारा, बाईसवें जिनवर हमारे।\nशंख चिह्न से पहचाने जाते, गिरनार के वासी॥\nरैवतक पर्वत पर तपस्या, पाया ज्ञान अपरम्पार।\nराजिमती का प्रेम त्याग कर, मुक्ति का लिया आधार॥`,
+mn:"We bow to Neminatha, our 22nd Jina, the conch-emblem Lord of Girnar. Through penance on Raivataka, attaining infinite knowledge, renouncing Rajimati's love for liberation."},
+{lbl:"स्तवन 2 — करुणा",
+txt:`पशुओं का रुदन सुनकर, करुणा जागी मन में।\nबारात छोड़ वन को गए, जानवर बचाने॥\nयह करुणा जैन धर्म की, सबसे बड़ी पहचान।\nनेमिनाथ की करुणा से, मिलता है कल्याण॥`,
+mn:"Hearing the cries of animals for the wedding feast, the groom abandoned the wedding procession to save them. This compassion is Jain Dharma's greatest identity."},
+{lbl:"प्रार्थना",
+txt:`करुणा दो हमको प्रभु, पशु पक्षी पर दया।\nगिरनार की यात्रा से, पाप जाएँ सारे॥\nनेमिनाथ के दर्शन से, हों भव के बोझ हल्के।\nजय जिनेन्द्र का नाद गूँजे, जीवन में शांति मिले॥`,
+mn:"Grant us compassion for all creatures. Through pilgrimage to Girnar may all sins be washed, the burden of existence lightened, and peace fill our lives."}
+]
+},
+{sym:"✨",name:"Siddha Chakra Puja",hindi:"सिद्ध चक्र पूजा",
+desc:"Prayer to the Navapad — nine sacred substances of Jainism",
+verses:[
+{lbl:"नवपद — नमस्कार",
+txt:`अरिहंत सिद्ध आचार्य, उपाध्याय साधु।\nदर्शन ज्ञान चारित्र तप — यह नव पद साधु।\nनवपद को नमन करूँ, सिद्धचक्र पूजन।\nमोक्ष मार्ग का यही है, श्रेष्ठ आराधन॥`,
+mn:"Salutations to the nine pads — Arihantas, Siddhas, Acharyas, Upadhyayas, Sadhus, Right Faith, Right Knowledge, Right Conduct, and Austerity. This Navpad worship is the greatest sadhana."},
+{lbl:"पूजा श्लोक",
+txt:`सिद्धचक्र का ध्यान करूँ, नवपद को नमन।\nआयम्बिल विधि से पूजन करके, शुद्ध करूँ मन॥\nओली के दिनों में जपते, नवपद की माला।\nआत्मा को शुद्ध करें हम, मिटे भव का जाला॥`,
+mn:"Meditating on Siddha Chakra, saluting Navpad, through Ayambil vow and proper worship, purifying the mind — through Navpad aradhana crossing the ocean of existence."},
+{lbl:"समापन प्रार्थना",
+txt:`नवपद के आशीर्वाद से, जीवन सफल हो।\nपाप कर्म सब कटें, आत्मा निर्मल हो॥\nसिद्धचक्र की कृपा से, मोक्ष का मार्ग मिले।\nजय जिनेन्द्र के नाद से, जीवन में शांति मिले॥`,
+mn:"By the blessings of Navpad, may life be successful, sinful karmas cut, soul become pure. Through Siddha Chakra worship, may the path to liberation be found."}
+]
+}
+];
+
+// ═══ RENDER ═══
+function renderTirthankaras(){
+const g=document.getElementById('tirthGrid');
+T.forEach((t,i)=>{
+const d=document.createElement('div');
+d.className='t-card';
+d.style.animationDelay=(i*0.03)+'s';
+d.innerHTML=`
+<span class="c-num">No. ${t.n}</span>
+<span class="c-sym">${t.sym}</span>
+<div class="c-name">${t.name}</div>
+<div class="c-hindi">${t.hindi}</div>
+<div class="c-emblem">${t.emblem}</div>
+`;
+d.onclick=()=>openChalisa(t);
+g.appendChild(d);
+});
+}
+
+function renderBhajans(){
+const g=document.getElementById('bhajanGrid');
+bhajans.forEach((b,i)=>{
+const d=document.createElement('div');
+d.className='bh-card';
+d.style.animationDelay=(i*0.06)+'s';
+d.innerHTML=`
+<span class="bh-sym">${b.sym}</span>
+<h3>${b.name}</h3>
+<div class="bh-hindi">${b.hindi}</div>
+<div class="bh-desc">${b.desc}</div>
+`;
+d.onclick=()=>openBhajan(b);
+g.appendChild(d);
+});
+}
+
+function buildContent(sym,title,htitle,sub,verses){
+let html=`
+<div class="ch-header">
+<span class="big-sym">${sym}</span>
+<h2>${title}</h2>
+<div class="h-title">${htitle}</div>
+<div class="ch-sub">${sub}</div>
+</div>`;
+verses.forEach(v=>{
+html+=`
+<div class="verse-block">
+<div class="v-label">${v.lbl}</div>
+<div class="doha-box">
+<div class="verse-text">${v.txt.replace(/\n/g,'<br>')}</div>
+</div>
+<div class="meaning">${v.mn}</div>
+</div>`;
+});
+return html;
+}
+
+function openChalisa(t){
+const verses=makeChalisa(t);
+showContent(buildContent(
+t.sym,
+t.name+' Chalisa',
+t.hindi+' चालीसा',
+ordinal(t.n)+' Tirthankara · Emblem: '+t.emblem,
+verses
+));
+}
+
+function openBhajan(b){
+showContent(buildContent(b.sym,b.name,b.hindi,b.desc,b.verses));
+}
+
+let _lastSection='tirth';
+
+function showContent(html){
+document.getElementById('tirth').style.display='none';
+document.getElementById('bhajan').style.display='none';
+const cv=document.getElementById('contentView');
+document.getElementById('contentInner').innerHTML=html;
+cv.classList.add('visible');
+cv.style.display='block';
+window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function closeContent(){
+const cv=document.getElementById('contentView');
+cv.classList.remove('visible');
+cv.style.display='none';
+document.getElementById(_lastSection).style.display='block';
+window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function showSection(id,btn){
+_lastSection=id;
+document.querySelectorAll('.section').forEach(s=>s.style.display='none');
+document.getElementById('contentView').style.display='none';
+document.getElementById('contentView').classList.remove('visible');
+document.getElementById(id).style.display='block';
+document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+if(btn) btn.classList.add('active');
+window.scrollTo({top:0,behavior:'smooth'});
+}
+
+window.addEventListener('scroll',()=>{
+const b=document.getElementById('scrollBtn');
+window.scrollY>300?b.classList.add('vis'):b.classList.remove('vis');
+});
+
+renderTirthankaras();
+renderBhajans();
+</script>
+</body>
+</html>
